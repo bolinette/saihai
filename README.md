@@ -133,18 +133,6 @@ assert cmd.args == {"steps": 3}
 The parser never writes to the console and never exits the process.
 Asking for help, or giving a command line it cannot accept, raises instead, and the error carries the text a command line tool would have printed.
 
-## Reference
-
-### Errors
-
-All errors derive from `saihai.errors.SaihaiError`, and a `CommandError` carries the exit `code` a tool should end on.
-
-| Error                    | Raised when                                                               |
-| ------------------------ | ------------------------------------------------------------------------- |
-| `CommandDefinitionError` | A command is malformed: a path conflict, or an argument saihai cannot map |
-| `CommandHelpError`       | Help was asked for, or no command was given; code 0 or 1                  |
-| `CommandUsageError`      | The command line does not match the command; code 2                       |
-
 ## License
 
 Saihai is released under the MIT license, see [LICENSE.txt](LICENSE.txt).
